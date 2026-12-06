@@ -9,7 +9,7 @@
 
 ### 👩‍💻 About Me
 
-- 🎓 3rd-year B.Tech Civil Engineering student at IIT Jodhpur
+- 🎓 4th-year B.Tech Civil Engineering student at IIT Jodhpur
 - 💻 Passionate about transforming data into actionable insights
 - 📊 Learning and building projects with **Power BI**, **SQL**, **Python**, and **Excel**
 - 🚀 Working on dashboards, notebooks, and analytical problem-solving
